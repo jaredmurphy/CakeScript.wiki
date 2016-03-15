@@ -11,3 +11,19 @@ Array.prototype.sample = function() {
   return this[randomIndex];
 }
 ```
+
+### Array.shuffle();
+
+* array.shuffle() takes an array and returns the array in a randomly scrambled order
+* the following code creates this prototype method
+```javascript
+Array.prototype.shuffle = function() {
+  for (var i = this.length-1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var temp = this[i];
+    this[i] = this[j];
+    this[j] = temp;
+  }
+  return this;
+}
+```
