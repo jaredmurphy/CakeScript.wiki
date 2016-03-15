@@ -37,7 +37,8 @@ arr.shuffle();
 ```
 
 ### Array.zip();
-* array.zip() takes an array as a parameter of equal length to the array calling the method and combines them into a hash as key-value pairs
+* array.zip() takes one parameter - an array of equal length to the array calling the method, and combines them into a hash as key-value pairs
+* will console log an error if the two arrays are not equal lengths
 * the following code creates this prototype method
 ```javascript
 Array.prototype.zip = function(values) {
