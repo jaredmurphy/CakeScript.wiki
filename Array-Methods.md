@@ -35,3 +35,24 @@ var arr = [1, 2, 3, 4, 5]
 arr.shuffle();
 => [5, 3, 1, 4, 2]
 ```
+
+### Array.zip();
+* array.zip() takes an array as a parameter of equal length to the array calling the method and combines them into a hash as key-value pairs
+* the following code creates this prototype method
+```javascript
+Array.prototype.zip = function(values) {
+  hashName = {};
+  if (this.length !== values.length) {
+    console.log("Error! ARRAYS NOT NOT EQUAL LENGTHS");
+  } else {
+    for (var i = 0; i < this.length; i++) {
+      hashName[this[i]] = values[i];
+    }
+  }
+  return hashName;
+}
+
+var a = ['a', 'b', 'c', 'd', 'e'];
+var b = ['one', 'two', 'three', 'four', 'five'];
+var hashling = a.zip(b);
+=> Object {'a': 'one', 'b': 'two', 'c': 'three', 'd': 'four', 'e': 'five'}
