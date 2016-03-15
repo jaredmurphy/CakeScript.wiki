@@ -10,6 +10,10 @@ Array.prototype.sample = function() {
   var randomIndex = Math.floor(Math.random() * length + 0);
   return this[randomIndex];
 }
+
+var arr = [1, 2, 3, 4, 5];
+arr.sample();
+=> 3
 ```
 
 ### Array.shuffle();
@@ -26,4 +30,8 @@ Array.prototype.shuffle = function() {
   }
   return this;
 }
+
+var arr = [1, 2, 3, 4, 5]
+arr.shuffle();
+=> [5, 3, 1, 4, 2]
 ```
