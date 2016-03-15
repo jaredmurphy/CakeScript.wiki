@@ -49,8 +49,8 @@ Array.prototype.zip = function(values) {
     for (var i = 0; i < this.length; i++) {
       hashName[this[i]] = values[i];
     }
+    return hashName;
   }
-  return hashName;
 }
 
 var a = ['a', 'b', 'c', 'd', 'e'];
