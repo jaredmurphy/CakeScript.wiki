@@ -45,14 +45,15 @@ hashling.size();
    });
  };
 
-var hashling = {"students": [
-                             {fname: "Chris", lname: "Booras", age: "26", favLang: "Javascript"}, 
-                             {fname: "Jason", lname: "Mahr", age: "30", favLang: "PHP"}
-                            ], 
-                "instructors": [{ 
-                             fname: "John", lname: "Mytko", age: "29", favLang: "CSS"}, 
-                             {fname: "Bryan", lname: "Bell", age: "33", favLang: "Rust"}
-                ]};
+var hashling = {
+    "students": [
+    {fname: "Chris", lname: "Booras", age: "26", favLang: "Javascript"}, 
+    {fname: "Jason", lname: "Mahr", age: "30", favLang: "PHP"}], 
+    
+    "instructors": [
+    {fname: "John", lname: "Mytko", age: "29", favLang: "CSS"}, 
+    {fname: "Bryan", lname: "Bell", age: "33", favLang: "Rust"}]
+};
 
 hashling.instructors.sortingHat('lname');
 => [{fname: "Bryan", lname: "Bell", age: "33", favLang: "Rust"}, 
