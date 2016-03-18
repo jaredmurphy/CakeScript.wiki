@@ -1,5 +1,3 @@
-## Gravy Array Methods
-
 ### Array.sample();
 
 * array.sample() takes an array and returns a random item in the array
