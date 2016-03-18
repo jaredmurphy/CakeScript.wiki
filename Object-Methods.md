@@ -1,5 +1,3 @@
-## Gravy Object Methods
-
 ### Object.size();
 
 * object.size() returns the length of the hash
