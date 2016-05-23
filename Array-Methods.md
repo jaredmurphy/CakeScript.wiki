@@ -1,3 +1,18 @@
+### Array.last();
+
+* array.last() takes an array and returns the last item in the array
+* the following code creates the prototype method:
+```javascript
+Array.prototype.last = function() {
+  var length = this.length;
+  return this[length -1];
+}
+
+var arr = [1, 2, 3, 4, 5];
+arr.last();
+=> 5
+```
+
 ### Array.sample();
 
 * array.sample() takes an array and returns a random item in the array
